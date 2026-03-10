@@ -1,0 +1,30 @@
+[project]
+authors = [{name = "scw97", email = "samcwhitehead@gmail.com"}]
+dependencies = []
+name = "sequence"
+requires-python = ">= 3.11"
+version = "0.1.0"
+
+[build-system]
+build-backend = "hatchling.build"
+requires = ["hatchling"]
+
+[tool.pixi.workspace]
+channels = ["conda-forge"]
+platforms = ["win-64"]
+
+[tool.pixi.pypi-dependencies]
+sequence = { path = ".", editable = true }
+
+[tool.pixi.tasks]
+nb = "jupyter notebook"
+
+[tool.pixi.dependencies]
+biopython = ">=1.86,<2"
+numpy = ">=2.4.2,<3"
+scipy = ">=1.17.1,<2"
+matplotlib = ">=3.10.8,<4"
+pandas = ">=3.0.1,<4"
+jupyter = ">=1.1.1,<2"
+ipykernel = ">=7.2.0,<8"
+pixi-pycharm = ">=0.0.10,<0.0.11"
