@@ -2828,7 +2828,7 @@ packages:
 - pypi: ./
   name: sequence
   version: 0.1.0
-  sha256: 425041db0540af79253eecb5eb3b51b97533852c1572b50e539b9df5c5a539e5
+  sha256: 011d1f6d192c0028452ebe2a3e90c31a48a36588d402a13589fd0ef4a0ee0a22
   requires_python: '>=3.11'
 - conda: https://conda.anaconda.org/conda-forge/noarch/setuptools-82.0.1-pyh332efcf_0.conda
   sha256: 82088a6e4daa33329a30bc26dc19a98c7c1d3f05c0f73ce9845d4eab4924e9e1
